@@ -6,5 +6,17 @@
 
 
 [![Khong-Co-Tieu-De97-20261119213615.png](https://i.postimg.cc/QxTvZ61N/Khong-Co-Tieu-De97-20261119213615.png)](https://postimg.cc/KRm0nD0C)
+<p align="center"><details><summary>useless extras</summary>
+  i like playing symphony orchestra simulator, dogma , dandy 's world , scrooms , project: rusher , the depths (alpha) , and more i forgot about 
+
+an artist, i rarely show my art unless i really trust you / or were friends 
+
+outside roblox games i like playing phigros and holodori (hololive dreams)
+
+i may or may not be weird torwards you, sorry in advance and do inform me
+
+i love my friends so ill bite if someone hurts them /halfsrs
+
+</details></p>
 
 [![Khong-Co-Tieu-De98-20261119215942-gradient-map-custom.png](https://i.postimg.cc/PqpS1J4B/Khong-Co-Tieu-De98-20261119215942-gradient-map-custom.png)](https://postimg.cc/1gS0Q9bH)
