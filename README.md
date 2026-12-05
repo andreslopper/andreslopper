@@ -8,7 +8,8 @@
 [![Khong-Co-Tieu-De97-20261119213615.png](https://i.postimg.cc/QxTvZ61N/Khong-Co-Tieu-De97-20261119213615.png)](https://postimg.cc/KRm0nD0C)
 <p align="center"><details><summary>useless extras</summary>
   i like playing symphony orchestra simulator, dogma , dandy 's world , scrooms , project: rusher , the depths (alpha) , and more i forgot about 
-
+ㅤㅤㅤ
+  
 an artist, i rarely show my art unless i really trust you / or were friends 
 
 outside roblox games i like playing phigros , holodori (hololive dreams) , and chiikawa pocket
