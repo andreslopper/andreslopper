@@ -13,7 +13,7 @@ an artist, i rarely show my art unless i really trust you / or were friends
 
 outside roblox games i like playing phigros , holodori (hololive dreams) , and chiikawa pocket
 
-i may or may not be weird torwards you, sorry in advance and do inform me
+i may or may not be weird about small issues torwards you, sorry in advance and do inform me
 
 i love my friends so ill bite if someone hurts them /halfsrs
 
