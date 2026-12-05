@@ -10,7 +10,7 @@
   i like playing symphony orchestra simulator, dogma , dandy 's world , scrooms , project: rusher , the depths (alpha) , and more i forgot about 
 ㅤㅤㅤ
   
-an artist, i rarely show my art unless i really trust you / or were friends 
+im an artist, i rarely show my art unless i really trust you / or were friends 
 
 outside roblox games i like playing phigros , holodori (hololive dreams) , and chiikawa pocket
 
