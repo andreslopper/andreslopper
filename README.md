@@ -11,7 +11,7 @@
 
 an artist, i rarely show my art unless i really trust you / or were friends 
 
-outside roblox games i like playing phigros and holodori (hololive dreams)
+outside roblox games i like playing phigros , holodori (hololive dreams) , and chiikawa pocket
 
 i may or may not be weird torwards you, sorry in advance and do inform me
 
