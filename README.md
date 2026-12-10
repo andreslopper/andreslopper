@@ -3,7 +3,7 @@
   <img src="https://i.postimg.cc/QCgxDvSQ/bea17b55abff96e05056b1cfc57fdbb2.jpg">
 </p> 
 
-<p align="center"> $\textcolor{#c2c2c2}{\text{7teen nonbinary individual with mental health issues. }}$ </p>
+<p align="center"> $\textcolor{#c2c2c2}{\text{7teen neumasc individual with mental health issues. }}$ </p>
 
 
 <details><summary>🫂</summary>
