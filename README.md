@@ -22,7 +22,7 @@
  
  @[elifi](https://github.com/chanceforgotdebtt)
 
- @[madeliene](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)
+ @[madeleine](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)
  
  @[bullet](https://github.com/puzzlingatrophyandrals)
 
