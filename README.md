@@ -3,9 +3,9 @@
   <img src="https://i.postimg.cc/QCgxDvSQ/bea17b55abff96e05056b1cfc57fdbb2.jpg">
 </p> 
 
-<p align="center"> $\textcolor{#c2c2c2}{\text{7teen neumasc individual with mental health issues. }}$ </p>
-
-
+<p align="center"> $\textcolor{#c2c2c2}{\text{7teen neumasc individual with mental health issues. }}$ 
+  
+  [新book](https://andreslopper.atabook.org/) ; [straw](https://shisapilled.straw.page/) ; [🎄](https://colormytree.me/2026/01M8KN4MBV8NVXTG857GWCM79Z)</p>
 <details><summary>🫂</summary>
   
 <p align="center"> 
