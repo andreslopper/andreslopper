@@ -6,9 +6,11 @@
 <p align="center"> $\textcolor{#c2c2c2}{\text{7teen nonbinary individual with mental health issues. }}$ </p>
 
 
-<p align="center"><details><summary>🫂</summary>
+<details><summary>🫂</summary>
   
- @[lestar](https://github.com/WalkingCorps)
+<p align="center"> 
+  
+  @[lestar](https://github.com/WalkingCorps)
 
  @[4rt](https://github.com/FormerGardens)
  
@@ -44,6 +46,6 @@
 
  @[gyu](https://github.com/THE-SAINT-OF-DEATH)
 
- @[koirin](https://github.com/koirinsdiary)
-</details></p>
+ @[koirin](https://github.com/koirinsdiary) </p>
+</details>
 
