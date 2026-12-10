@@ -18,11 +18,11 @@ outside roblox games i like playing phigros , holodori (hololive dreams) , and c
 
   -
   
-i may or may not be weird about small issues that i hear/see , sorry in advance and do inform me
+i may or may not be weird about small issues that i hear/see , sorry in advance and do inform me if youre uncomfy
 
   -
   
-i love my friends so ill bite if someone hurts them /halfsrs
+i love my friends so ill bite them if someone hurts my friends /halfsrs
 
 </details> </p>
 
