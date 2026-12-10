@@ -5,24 +5,45 @@
 
 <p align="center"> $\textcolor{#c2c2c2}{\text{7teen nonbinary individual with mental health issues. }}$ </p>
 
-<p align="center"> <details><summary>useless extras</summary>
-  i like playing symphony orchestra simulator, dogma , dandy 's world , scrooms , project: rusher , the depths (alpha) , and more i forgot about 
-  
-  -
-  
-im an artist, i rarely show my art unless i really trust you / or were friends 
 
-  -
+<p align="center"><details><summary>🫂</summary>
   
-outside roblox games i like playing phigros , holodori (hololive dreams) , and chiikawa pocket
+ @[lestar](https://github.com/WalkingCorps)
 
-  -
-  
-i may or may not be weird about small issues that i hear/see , sorry in advance and do inform me if youre uncomfy
+ @[4rt](https://github.com/FormerGardens)
+ 
+ @[nika](https://github.com/NikaMokochi)
+ 
+ @[lili](https://github.com/HerWordsKill)
+ 
+ @[ashie](https://github.com/MMmozzarellaA)
+ 
+ @[elifi](https://github.com/chanceforgotdebtt)
 
-  -
-  
-i love my friends so ill bite them if someone hurts my friends /halfsrs
+ @[madeliene](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)
+ 
+ @[bullet](https://github.com/puzzlingatrophyandrals)
 
-</details> </p>
+ @[sinx](https://github.com/OlgaSinxer)
+ 
+ @[baku](https://github.com/samuraswife)
+
+ @[wonka](https://github.com/spring-fever)
+
+ @[ryu](https://github.com/eletricsie)
+
+ @[evan](https://github.com/farronhart)
+
+ @[noctis](https://github.com/CrisisShow)
+
+ @[pen](https://github.com/Lucallislullaby)
+
+ @[hellicat](https://github.com/ilovetanks)
+
+ @[four](https://github.com/duowithme)
+
+ @[gyu](https://github.com/THE-SAINT-OF-DEATH)
+
+ @[koirin](https://github.com/koirinsdiary)
+</details></p>
 
