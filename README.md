@@ -1,5 +1,7 @@
 
- [![bea17b55abff96e05056b1cfc57fdbb2.jpg](https://i.postimg.cc/QCgxDvSQ/bea17b55abff96e05056b1cfc57fdbb2.jpg)](https://postimg.cc/fSLhj2Gy)
+<p align="center">
+  <img src="https://i.postimg.cc/QCgxDvSQ/bea17b55abff96e05056b1cfc57fdbb2.jpg">
+</p> 
 
 <p align="center"> $\textcolor{#c2c2c2}{\text{7teen nonbinary individual with mental health issues. }}$ </p>
 
