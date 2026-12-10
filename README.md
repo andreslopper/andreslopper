@@ -42,6 +42,8 @@
 
  @[hellicat](https://github.com/ilovetanks)
 
+ @[clover](https://github.com/Coinsflips)
+
  @[four](https://github.com/duowithme)
 
  @[gyu](https://github.com/THE-SAINT-OF-DEATH)
