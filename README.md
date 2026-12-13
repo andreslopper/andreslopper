@@ -5,7 +5,7 @@
 
 <p align="center"> $\textcolor{#c2c2c2}{\text{7teen neumasc individual with mental health issues. }}$ 
 
-<p align="center"> $\textcolor{#2a2a2a}{\text{im unemployed and my art style is straight up nuts 😿 }}$ </p>
+<p align="center"> $\textcolor{#3a3a3a}{\text{im unemployed and my art style is straight up nuts 😿 }}$ </p>
   
   [新book](https://andreslopper.atabook.org/) ; [straw](https://shisapilled.straw.page/) ; [🎄](https://colormytree.me/2026/01M8KN4MBV8NVXTG857GWCM79Z)</p>
 <details><summary>🫂</summary>
