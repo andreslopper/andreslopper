@@ -4,6 +4,8 @@
 </p> 
 
 <p align="center"> $\textcolor{#c2c2c2}{\text{7teen neumasc individual with mental health issues. }}$ 
+
+<p align="center"> im unemployed and my art style stright up nuts 😿 </p>
   
   [新book](https://andreslopper.atabook.org/) ; [straw](https://shisapilled.straw.page/) ; [🎄](https://colormytree.me/2026/01M8KN4MBV8NVXTG857GWCM79Z)</p>
 <details><summary>🫂</summary>
