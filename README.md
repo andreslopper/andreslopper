@@ -21,6 +21,8 @@
  @[lili](https://github.com/HerWordsKill)
  
  @[ashie](https://github.com/MMmozzarellaA)
+
+ @[pinc](https://github.com/Pinckore)
  
  @[elifi](https://github.com/chanceforgotdebtt)
 
