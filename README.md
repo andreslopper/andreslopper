@@ -1,57 +1,7 @@
-
 <p align="center">
-  <img src="https://i.postimg.cc/QCgxDvSQ/bea17b55abff96e05056b1cfc57fdbb2.jpg">
-</p> 
-
-<p align="center"> $\textcolor{#c2c2c2}{\text{7teen neumasc individual with mental health issues. }}$ 
-
-<p align="center"> $\textcolor{#3a3a3a}{\text{im unemployed and my art style is straight up nuts 😿 }}$ </p>
+  <img src="https://i.postimg.cc/66f5x1nX/b4a015372ad81b5cf121904307b973c6.jpg" <\p>
+  <p align="center">
   
-  [新book](https://andreslopper.atabook.org/) ; [straw](https://shisapilled.straw.page/) ; [🎄](https://colormytree.me/2026/01M8KN4MBV8NVXTG857GWCM79Z)</p>
-<details><summary>🫂</summary>
-  
-<p align="center"> 
-  
-  @[lestar](https://github.com/WalkingCorps)
+ [![41b020aa47b90d705279461151ee5a3d.jpg](https://i.postimg.cc/dtFk8yRm/41b020aa47b90d705279461151ee5a3d.jpg)](https://postimg.cc/kDjgCDpB)ㅤㅤㅤ [![4392c91ebad5c7ae1bfd1d5b689e8a0b.jpg](https://i.postimg.cc/HWwjsLGZ/4392c91ebad5c7ae1bfd1d5b689e8a0b.jpg)](https://postimg.cc/kD57TqgK)ㅤㅤㅤ [![4633b9fef6a75025e73ff52a8eb234e6.jpg](https://i.postimg.cc/0jMfDJpw/4633b9fef6a75025e73ff52a8eb234e6.jpg)](https://postimg.cc/y3Kczxp1)ㅤㅤㅤ [![10c3fb334bddad2454f1d410b4a992b4.jpg](https://i.postimg.cc/bwj7Yzh6/10c3fb334bddad2454f1d410b4a992b4.jpg)](https://postimg.cc/w70f0Y3J)ㅤㅤㅤ [![97e81ee9c38a079095c6651d2ab7d3dd.jpg](https://i.postimg.cc/d1S6h9Z6/97e81ee9c38a079095c6651d2ab7d3dd.jpg)](https://postimg.cc/7G00c0VJ)ㅤㅤㅤ [![c183628816e28771235e14e50575ca7e.jpg](https://i.postimg.cc/V6SGBTwy/c183628816e28771235e14e50575ca7e.jpg)](https://postimg.cc/XGbknsXx)
 
- @[4rt](https://github.com/FormerGardens)
- 
- @[nika](https://github.com/NikaMokochi)
- 
- @[lili](https://github.com/HerWordsKill)
- 
- @[ashie](https://github.com/MMmozzarellaA)
-
- @[pinc](https://github.com/Pinckore)
- 
- @[elifi](https://github.com/chanceforgotdebtt)
-
- @[madeleine](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)
- 
- @[bullet](https://github.com/puzzlingatrophyandrals)
-
- @[sinx](https://github.com/OlgaSinxer)
- 
- @[baku](https://github.com/samuraswife)
-
- @[wonka](https://github.com/spring-fever)
-
- @[ryu](https://github.com/eletricsie)
-
- @[evan](https://github.com/farronhart)
-
- @[noctis](https://github.com/CrisisShow)
-
- @[pen](https://github.com/Lucallislullaby)
-
- @[hellicat](https://github.com/ilovetanks)
-
- @[clover](https://github.com/Coinsflips)
-
- @[four](https://github.com/duowithme)
-
- @[gyu](https://github.com/THE-SAINT-OF-DEATH)
-
- @[koirin](https://github.com/koirinsdiary) </p>
-</details>
-
+ revamping all of this shite
